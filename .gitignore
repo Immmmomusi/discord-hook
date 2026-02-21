@@ -1,0 +1,42 @@
+# Discord credentials (NEVER commit these!)
+.env
+*.env
+settings.json
+settings.local.json
+
+# Bot tokens and secrets
+*TOKEN*
+*token*
+
+# Logs
+*.log
+discord-hook.log
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+tmp/
+temp/
+
+# Discord enabled flag (project-specific)
+discord-enabled
